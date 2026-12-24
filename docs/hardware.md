@@ -48,11 +48,45 @@ typedef struct struct_message {
 
 크기는 나사 고정부를 포함한 STL의 외곽 치수입니다.
 
-| 본체 상판 | 웨어러블 v1 몸체 |
+### 본체
+
+옆면은 벌집 모양으로 뚫어 공기가 통하고, 상판에는 MQ-9 구멍과 OLED 창이 있습니다.
+
+| 몸체 | 상판 |
 |:---:|:---:|
-| <img src="images/cad-main-lid.png" alt="본체 상판 설계" width="380"> | <img src="images/cad-wearable-v1-body.png" alt="웨어러블 v1 몸체 설계" width="330"> |
-| **웨어러블 v2 상판** | **웨어러블 v3 상판** |
-| <img src="images/cad-wearable-v2-lid.png" alt="웨어러블 v2 상판 설계" width="380"> | <img src="images/cad-wearable-v3-lid.png" alt="웨어러블 v3 상판 설계" width="330"> |
+| <img src="images/cad-main-body.png" alt="몸체 설계" width="260"> | <img src="images/cad-main-lid.png" alt="상판 설계" width="260"> |
+
+### 웨어러블 v1
+
+부품을 층마다 나눠 넣고 나사로 쌓는 구조입니다.
+
+| 조립 | 4층 (상판) | 3층 |
+|:---:|:---:|:---:|
+| <img src="images/cad-wearable-v1.png" alt="조립 설계" width="260"> | <img src="images/cad-wearable-v1-lid.png" alt="4층 (상판) 설계" width="260"> | <img src="images/cad-wearable-v1-upper.png" alt="3층 설계" width="260"> |
+
+| 2층 | 1층 (바닥) |
+|:---:|:---:|
+| <img src="images/cad-wearable-v1-lower.png" alt="2층 설계" width="260"> | <img src="images/cad-wearable-v1-base.png" alt="1층 (바닥) 설계" width="260"> |
+
+### 웨어러블 v2
+
+층을 없애고 한 통에 담았습니다. 안에 넣는 받침은 따로 만들었습니다.
+
+| 몸체 | 상판 |
+|:---:|:---:|
+| <img src="images/cad-wearable-v2-body.png" alt="몸체 설계" width="260"> | <img src="images/cad-wearable-v2-lid.png" alt="상판 설계" width="260"> |
+
+| 받침 1 | 받침 2 |
+|:---:|:---:|
+| <img src="images/cad-wearable-v2-tray-a.png" alt="받침 1 설계" width="260"> | <img src="images/cad-wearable-v2-tray-b.png" alt="받침 2 설계" width="260"> |
+
+### 웨어러블 v3
+
+시연에 쓴 원형 케이스입니다. 바닥에 부품 위치를 잡는 턱을 세워 별도 받침이 필요 없습니다.
+
+| 몸체 | 상판 |
+|:---:|:---:|
+| <img src="images/cad-wearable-v3-body.png" alt="몸체 설계" width="260"> | <img src="images/cad-wearable-v3-lid.png" alt="상판 설계" width="260"> |
 
 ## 전력 계산
 
